@@ -26,5 +26,6 @@
 
 **Others**
 - [algorithm010/algorithm010](https://github.com/algorithm010/algorithm010)
+- [apache/doris-website](https://github.com/apache/doris-website)
 - [MoePlayer/hexo-tag-aplayer](https://github.com/MoePlayer/hexo-tag-aplayer)
 <!-- OSS:END -->
