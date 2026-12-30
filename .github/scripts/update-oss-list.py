@@ -89,12 +89,35 @@ def build_section(totals, config):
             + " — add them to .github/oss.json"
         )
 
+    main_buckets = [(name, repos) for name, repos in buckets if name != fallback]
+    fallback_repos = [
+        repo
+        for name, repos in buckets
+        if name == fallback
+        for repo in repos
+    ]
+
     lines = []
-    for name, repos in buckets:
-        lines.append(f"**{name}**")
-        for repo in sorted(repos, key=lambda r: (-candidates[r], r.lower())):
+    if main_buckets:
+        lines.append("| Area | Repositories |")
+        lines.append("| :--- | :--- |")
+        for name, repos in main_buckets:
+            ordered = sorted(repos, key=lambda r: (-candidates[r], r.lower()))
+            links = " · ".join(f"[{repo}](https://github.com/{repo})" for repo in ordered)
+            lines.append(f"| **{name}** | {links} |")
+
+    if fallback_repos:
+        ordered = sorted(fallback_repos, key=lambda r: (-candidates[r], r.lower()))
+        if lines:
+            lines.append("")
+        lines.append("<details>")
+        lines.append(f"<summary>More contributions ({len(ordered)})</summary>")
+        lines.append("")
+        for repo in ordered:
             lines.append(f"- [{repo}](https://github.com/{repo})")
         lines.append("")
+        lines.append("</details>")
+
     return "\n".join(lines).rstrip() + "\n"
 
 
