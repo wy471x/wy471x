@@ -24,6 +24,8 @@ README = os.path.join(ROOT, "README.md")
 CONFIG = os.path.join(ROOT, ".github", "oss.json")
 START = "<!-- OSS:START -->"
 END = "<!-- OSS:END -->"
+PROJECTS_START = "<!-- PROJECTS:START -->"
+PROJECTS_END = "<!-- PROJECTS:END -->"
 
 QUERIES = {
     "issue": "author:{user}+is:issue",
@@ -121,6 +123,58 @@ def build_section(totals, config):
     return "\n".join(lines).rstrip() + "\n"
 
 
+def collect_projects(user, topic):
+    proc = subprocess.run(
+        [
+            "gh",
+            "api",
+            f"users/{user}/repos?type=owner&per_page=100",
+            "--paginate",
+            "--slurp",
+        ],
+        capture_output=True,
+        text=True,
+    )
+    if proc.returncode != 0:
+        raise SystemExit(f"gh api failed for users/{user}/repos\n{proc.stderr.strip()}")
+    pages = json.loads(proc.stdout)
+    repos = [
+        repo
+        for page in pages
+        for repo in page
+        if not repo.get("fork")
+        and not repo.get("private")
+        and topic in (repo.get("topics") or [])
+    ]
+    repos.sort(
+        key=lambda r: (r.get("stargazers_count", 0), r.get("pushed_at", "")),
+        reverse=True,
+    )
+    print(f"  projects {len(repos):3} repos with topic '{topic}'")
+    return repos
+
+
+def build_projects_section(repos):
+    lines = []
+    for repo in repos:
+        name = repo["name"]
+        url = repo["html_url"]
+        desc = (repo.get("description") or "").strip()
+        if desc:
+            lines.append(f"- [**{name}**]({url}) — {desc}")
+        else:
+            lines.append(f"- [**{name}**]({url})")
+    return ("\n".join(lines) + "\n") if lines else ""
+
+
+def replace_block(readme, start, end, content):
+    if start not in readme or end not in readme:
+        raise SystemExit(f"README.md is missing the {start} / {end} markers")
+    head, rest = readme.split(start, 1)
+    _, tail = rest.split(end, 1)
+    return f"{head}{start}\n{content}{end}{tail}"
+
+
 def main():
     check_only = "--check" in sys.argv
     with open(CONFIG, encoding="utf-8") as fh:
@@ -129,15 +183,19 @@ def main():
     print(f"Scanning participation for {config['user']}...")
     section = build_section(collect(config["user"]), config)
 
+    projects_topic = config.get("projects_topic")
+    projects_section = None
+    if projects_topic:
+        projects_section = build_projects_section(
+            collect_projects(config["user"], projects_topic)
+        )
+
     with open(README, encoding="utf-8") as fh:
         readme = fh.read()
 
-    if START not in readme or END not in readme:
-        raise SystemExit(f"README.md is missing the {START} / {END} markers")
-
-    head, rest = readme.split(START, 1)
-    _, tail = rest.split(END, 1)
-    updated = f"{head}{START}\n{section}{END}{tail}"
+    updated = replace_block(readme, START, END, section)
+    if projects_section is not None:
+        updated = replace_block(updated, PROJECTS_START, PROJECTS_END, projects_section)
 
     if updated == readme:
         print("README already up to date.")

@@ -7,7 +7,15 @@
 Building open-source infrastructure across API gateways, observability, and terminal interfaces.
 Lately exploring AI agent systems and developer tooling.
 
-### Open Source
+### Projects
+
+<!-- PROJECTS:START -->
+- [**pocket-cosmos**](https://github.com/wy471x/pocket-cosmos) — Pocket Cosmos — A single-repository constellation of handcrafted Web / Three.js games
+- [**brevia**](https://github.com/wy471x/brevia) — A calm, self-hosted open-source news aggregator and daily brief reader.
+- [**playship**](https://github.com/wy471x/playship) — Open-source multi-platform mini-game publishing CLI (WeChat, Douyin, itch.io, Poki, Telegram, CrazyGames, Discord Activities, YouTube Playables)
+<!-- PROJECTS:END -->
+
+### Contributions
 
 <!-- OSS:START -->
 | Area | Repositories |

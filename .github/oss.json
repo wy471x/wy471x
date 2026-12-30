@@ -1,5 +1,6 @@
 {
   "user": "wy471x",
+  "projects_topic": "featured",
   "exclude": [
     "wy471x/wy471x",
     "ottertui/.github"
