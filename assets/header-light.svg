@@ -1,9 +1,11 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 156" width="800" height="156" role="img" aria-label="Yong Wan (@wy471x)">
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 160" width="800" height="160" role="img" aria-label="Yong Wan (@wy471x)">
   <title>Yong Wan (@wy471x)</title>
-  <text x="0" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#57606A">OPEN SOURCE · SINCE 2019</text>
-  <text x="0" y="76"><tspan font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="400" fill="#111111">Yong Wan</tspan><tspan dx="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#57606A">@wy471x</tspan></text>
-  <text x="0" y="114" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#57606A">Hear the wind sing, quietly wait for the flowers to bloom.</text>
-  <text x="800" y="62" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606A">API Gateway · Observability</text>
-  <text x="800" y="82" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606A">Terminal UI · AI Agents</text>
-  <line x1="0" y1="144.5" x2="800" y2="144.5" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+  <circle cx="3" cy="24" r="3" fill="#C2410C" />
+  <text x="14" y="28" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11" letter-spacing="2.2" fill="#57606A">OPEN SOURCE · SINCE 2019</text>
+  <text x="0" y="78"><tspan font-family="Georgia, 'Times New Roman', serif" font-size="42" font-weight="400" fill="#111111">Yong Wan</tspan><tspan dx="14" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="14" fill="#57606A">@wy471x</tspan></text>
+  <text x="0" y="116" font-family="Georgia, 'Times New Roman', serif" font-size="15" font-style="italic" fill="#57606A">Hear the wind sing, quietly wait for the flowers to bloom.</text>
+  <text x="800" y="65" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606A">API Gateway · Observability</text>
+  <text x="800" y="85" text-anchor="end" font-family="ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace" font-size="11.5" fill="#57606A">Terminal UI · AI Agents</text>
+  <line x1="0" y1="146.5" x2="800" y2="146.5" stroke="#D0D7DE" stroke-width="1" shape-rendering="crispEdges" />
+  <line x1="0" y1="150.5" x2="800" y2="150.5" stroke="#D0D7DE" stroke-opacity="0.45" stroke-width="1" shape-rendering="crispEdges" />
 </svg>

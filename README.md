@@ -4,15 +4,14 @@
   <img width="800" src="assets/header-light.svg" alt="Yong Wan (@wy471x) — Hear the wind sing, quietly wait for the flowers to bloom." />
 </picture>
 
-Building open-source infrastructure across API gateways, observability, and terminal interfaces.
-Lately exploring AI agent systems and developer tooling.
+Building open-source infrastructure by day, handcrafted developer tools and web toys on the side.
 
 ### Projects
 
 <!-- PROJECTS:START -->
-- [**pocket-cosmos**](https://github.com/wy471x/pocket-cosmos) — Pocket Cosmos — A single-repository constellation of handcrafted Web / Three.js games
-- [**brevia**](https://github.com/wy471x/brevia) — A calm, self-hosted open-source news aggregator and daily brief reader.
-- [**playship**](https://github.com/wy471x/playship) — Open-source multi-platform mini-game publishing CLI (WeChat, Douyin, itch.io, Poki, Telegram, CrazyGames, Discord Activities, YouTube Playables)
+- [**pocket-cosmos**](https://github.com/wy471x/pocket-cosmos) — Handcrafted Web & Three.js mini-games in a single constellation
+- [**brevia**](https://github.com/wy471x/brevia) — Calm, self-hosted news aggregator and daily brief reader
+- [**playship**](https://github.com/wy471x/playship) — Multi-platform mini-game publishing CLI for web & social platforms
 <!-- PROJECTS:END -->
 
 ### Contributions
@@ -20,10 +19,10 @@ Lately exploring AI agent systems and developer tooling.
 <!-- OSS:START -->
 | Area | Repositories |
 | :--- | :--- |
-| **API Gateway** | [apache/shenyu](https://github.com/apache/shenyu) · [apache/shenyu-website](https://github.com/apache/shenyu-website) · [apache/shenyu-dashboard](https://github.com/apache/shenyu-dashboard) |
-| **Observability** | [apache/hertzbeat](https://github.com/apache/hertzbeat) · [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) |
+| **API Gateway** | [apache/shenyu](https://github.com/apache/shenyu)&nbsp;· [apache/shenyu-website](https://github.com/apache/shenyu-website)&nbsp;· [apache/shenyu-dashboard](https://github.com/apache/shenyu-dashboard) |
+| **Observability** | [apache/hertzbeat](https://github.com/apache/hertzbeat)&nbsp;· [GreptimeTeam/greptimedb](https://github.com/GreptimeTeam/greptimedb) |
 | **Terminal UI** | [ottertui/ottertui](https://github.com/ottertui/ottertui) |
-| **AI Agents** | [makecindy/cindy](https://github.com/makecindy/cindy) · [apache/maka](https://github.com/apache/maka) · [higress-group/HiRoute](https://github.com/higress-group/HiRoute) |
+| **AI Agents** | [makecindy/cindy](https://github.com/makecindy/cindy)&nbsp;· [apache/maka](https://github.com/apache/maka)&nbsp;· [higress-group/HiRoute](https://github.com/higress-group/HiRoute) |
 
 <details>
 <summary>More contributions (3)</summary>
@@ -37,4 +36,4 @@ Lately exploring AI agent systems and developer tooling.
 
 ---
 
-[Blog](https://wy471x.github.io) · [X](https://x.com/wy471x) · [Email](mailto:wanyong@apache.org)
+<sub>[Blog](https://wy471x.github.io) &nbsp;·&nbsp; [X](https://x.com/wy471x) &nbsp;·&nbsp; [Email](mailto:wanyong@apache.org)</sub>

@@ -15,6 +15,7 @@ Requires the `gh` CLI (GH_TOKEN is picked up from the environment).
 
 import json
 import os
+import re
 import subprocess
 import sys
 from collections import Counter
@@ -105,7 +106,7 @@ def build_section(totals, config):
         lines.append("| :--- | :--- |")
         for name, repos in main_buckets:
             ordered = sorted(repos, key=lambda r: (-candidates[r], r.lower()))
-            links = " · ".join(f"[{repo}](https://github.com/{repo})" for repo in ordered)
+            links = "&nbsp;· ".join(f"[{repo}](https://github.com/{repo})" for repo in ordered)
             lines.append(f"| **{name}** | {links} |")
 
     if fallback_repos:
@@ -154,12 +155,27 @@ def collect_projects(user, topic):
     return repos
 
 
-def build_projects_section(repos):
+def clean_description(name, desc):
+    text = (desc or "").strip()
+    if not text:
+        return ""
+    tokens = [re.escape(part) for part in re.split(r"[-_]+", name) if part]
+    if tokens:
+        pattern = r"^" + r"[\s_-]+".join(tokens) + r"\s*[—–-]\s*"
+        text = re.sub(pattern, "", text, flags=re.IGNORECASE).strip()
+    return text.rstrip(".").strip()
+
+
+def build_projects_section(repos, overrides=None):
+    overrides = overrides or {}
     lines = []
     for repo in repos:
         name = repo["name"]
         url = repo["html_url"]
-        desc = (repo.get("description") or "").strip()
+        if name in overrides:
+            desc = overrides[name].strip()
+        else:
+            desc = clean_description(name, repo.get("description"))
         if desc:
             lines.append(f"- [**{name}**]({url}) — {desc}")
         else:
@@ -187,7 +203,8 @@ def main():
     projects_section = None
     if projects_topic:
         projects_section = build_projects_section(
-            collect_projects(config["user"], projects_topic)
+            collect_projects(config["user"], projects_topic),
+            config.get("project_descriptions"),
         )
 
     with open(README, encoding="utf-8") as fh:

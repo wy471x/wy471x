@@ -1,6 +1,11 @@
 {
   "user": "wy471x",
   "projects_topic": "featured",
+  "project_descriptions": {
+    "pocket-cosmos": "Handcrafted Web & Three.js mini-games in a single constellation",
+    "brevia": "Calm, self-hosted news aggregator and daily brief reader",
+    "playship": "Multi-platform mini-game publishing CLI for web & social platforms"
+  },
   "exclude": [
     "wy471x/wy471x",
     "ottertui/.github"
