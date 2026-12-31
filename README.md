@@ -10,6 +10,7 @@ Building open-source infrastructure by day, handcrafted developer tools and web 
 
 <!-- PROJECTS:START -->
 - [**pocket-cosmos**](https://github.com/wy471x/pocket-cosmos) — Handcrafted Web & Three.js mini-games in a single constellation
+- [**vireo**](https://github.com/wy471x/vireo) — Low-latency, open-source native remote desktop for Linux, macOS, iOS, and Web
 - [**brevia**](https://github.com/wy471x/brevia) — Calm, self-hosted news aggregator and daily brief reader
 - [**playship**](https://github.com/wy471x/playship) — Multi-platform mini-game publishing CLI for web & social platforms
 <!-- PROJECTS:END -->
@@ -25,11 +26,12 @@ Building open-source infrastructure by day, handcrafted developer tools and web 
 | **AI Agents** | [makecindy/cindy](https://github.com/makecindy/cindy)&nbsp;· [apache/maka](https://github.com/apache/maka)&nbsp;· [higress-group/HiRoute](https://github.com/higress-group/HiRoute) |
 
 <details>
-<summary>More contributions (3)</summary>
+<summary>More contributions (4)</summary>
 
 - [algorithm010/algorithm010](https://github.com/algorithm010/algorithm010)
 - [apache/doris-website](https://github.com/apache/doris-website)
 - [MoePlayer/hexo-tag-aplayer](https://github.com/MoePlayer/hexo-tag-aplayer)
+- [yetone/alma](https://github.com/yetone/alma)
 
 </details>
 <!-- OSS:END -->
