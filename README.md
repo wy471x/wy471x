@@ -37,4 +37,4 @@ Lately exploring AI agent systems and developer tooling.
 
 ---
 
-[Blog](https://wy471x.github.io) · [X](https://x.com/wy471x)
+[Blog](https://wy471x.github.io) · [X](https://x.com/wy471x) · [wanyong@apache.org](mailto:wanyong@apache.org)
